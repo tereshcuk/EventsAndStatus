@@ -8,7 +8,7 @@ const ProjectList = ({ projects }) => {
     return (
         <div className="project-list">
             {projects.map((project) => (
-                <div key={project.img} className="project-card">
+                <div key={project.id} className="project-card">
                     <img src={project.img} alt={project.category} />
                     <p>{project.category}</p>
                 </div>
